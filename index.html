@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Saran R S is a Computer Science graduate building modern, responsive web experiences with HTML, CSS, JavaScript, React, Node.js and databases."
+    />
+    <title>Saran R S | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a href="#home" class="brand" aria-label="Saran R S home">Saran <span>R S</span></a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy" data-aos="fade-right">
+            <p class="eyebrow">Computer Science Engineer</p>
+            <h1>Building purposeful digital experiences from scratch.</h1>
+            <p class="lead">
+              I am Saran R S, a 2026 Computer Science graduate from Mar Ephraem College of Engineering,
+              passionate about turning ideas into clean, responsive, and user-friendly web experiences.
+            </p>
+
+            <div class="cta-row">
+              <a href="#projects" class="primary-btn">View Projects</a>
+              <a href="mailto:saran.rs@gmail.com" class="secondary-btn">Let’s Talk</a>
+            </div>
+
+            <ul class="quick-facts">
+              <li>
+                <strong>2026</strong>
+                <span>Graduate</span>
+              </li>
+              <li>
+                <strong>Full Stack</strong>
+                <span>Focused</span>
+              </li>
+              <li>
+                <strong>Creative</strong>
+                <span>Mindset</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" data-aos="zoom-in" data-aos-delay="120">
+            <div class="photo-card">
+              <img src="saran.jpeg" alt="Portrait of Saran R S" onerror="this.style.display='none'; this.parentElement.classList.add('fallback');" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <p class="eyebrow small">About Me</p>
+            <h2>Driven by design, logic, and problem-solving.</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-copy" data-aos="fade-right">
+              <p>
+                I recently completed my B.E. in Computer Science Engineering from Mar Ephraem College of Engineering,
+                and I am excited to build meaningful digital products that balance aesthetics and performance.
+              </p>
+              <p>
+                My work is grounded in modern front-end and full-stack fundamentals, with hands-on interest in
+                HTML, CSS, JavaScript, Tailwind CSS, Node.js, React, MongoDB, and MySQL.
+              </p>
+            </div>
+
+            <div class="info-panel" data-aos="fade-left">
+              <div class="info-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <label>Location</label>
+                  <span>India</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <label>Phone</label>
+                  <a href="tel:+918056518066">+91 8056518066</a>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <label>Email</label>
+                  <a href="mailto:saran.rs@gmail.com">saran.rs@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills section" id="skills">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <p class="eyebrow small">Skills</p>
+            <h2>Technologies I work with.</h2>
+          </div>
+
+          <div class="skill-grid">
+            <div class="skill-card" data-aos="fade-up"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="50"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="100"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="150"><i class="fa-solid fa-wand-sparkles"></i><span>Tailwind CSS</span></div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="200"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="250"><i class="fa-brands fa-react"></i><span>React</span></div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="300"><i class="fa-solid fa-database"></i><span>MongoDB</span></div>
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="350"><i class="fa-solid fa-table"></i><span>MySQL</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <p class="eyebrow small">Projects</p>
+            <h2>Selected work that reflects my growth.</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card" data-aos="fade-up">
+              <div class="project-badge">Portfolio</div>
+              <h3>Creative Personal Landing Page</h3>
+              <p>
+                A modern single-page portfolio built with clean UI, motion, and personalized storytelling.
+              </p>
+              <ul>
+                <li>Responsive layout</li>
+                <li>Modern design system</li>
+                <li>Interactive sections</li>
+              </ul>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="80">
+              <div class="project-badge">Web App</div>
+              <h3>Campus Connect Portal</h3>
+              <p>
+                A student information dashboard concept for sharing announcements, events, and resources.
+              </p>
+              <ul>
+                <li>Card-based design</li>
+                <li>Dynamic sections</li>
+                <li>Easy navigation</li>
+              </ul>
+            </article>
+
+            <article class="project-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="project-badge">Productivity</div>
+              <h3>Task Manager Dashboard</h3>
+              <p>
+                A simple yet functional productivity app to manage tasks, deadlines, and project progress.
+              </p>
+              <ul>
+                <li>Task tracking</li>
+                <li>Clean interface</li>
+                <li>Fast user experience</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="education section" id="education">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <p class="eyebrow small">Education</p>
+            <h2>Academic background.</h2>
+          </div>
+
+          <div class="timeline" data-aos="fade-up">
+            <div class="timeline-item">
+              <span class="year">2022 - 2026</span>
+              <div class="timeline-content">
+                <h3>B.E. in Computer Science Engineering</h3>
+                <p>Mar Ephraem College of Engineering</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container contact-wrap" data-aos="fade-up">
+          <div>
+            <p class="eyebrow small">Contact</p>
+            <h2>Let’s build something meaningful.</h2>
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:+918056518066" class="primary-btn"><i class="fa-solid fa-phone"></i> Call Me</a>
+            <a href="mailto:saran.rs@gmail.com" class="secondary-btn"><i class="fa-solid fa-envelope"></i> Email Me</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Saran R S</p>
+        <div class="socials">
+          <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
